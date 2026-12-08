@@ -2,8 +2,8 @@
 
 **Enterprise AI deployment leader who still ships code.** I take LLM apps and autonomous agents from pilot to production inside large organizations: redesign the workflow, wire agents into the systems of record, put guardrails and evals in before launch, and measure the business result.
 
-Forward Deployed Engineer · Data Scientist · Agentic AI builder
-Founder & CEO, **Bestie Labs Inc.** (Bestie, a consumer AI app that scores ingredient safety for cosmetics, food and beverage)
+AI/ML leader at **Walmart (Sam's Club)**, shipping production AI across retail operations
+Also building **Bestie Labs Inc.** (Founder, Bestie: a consumer AI app that scores ingredient safety for cosmetics, food and beverage)
 Frisco, TX (Dallas area) · Organizer, **Dallas Claude Community** monthly meetup
 
 ---
@@ -60,8 +60,8 @@ Built during the **Gauntlet AI AI Engineering Fellowship** (Austin, Jun to Aug 2
 
 ## Background
 
-- **Bestie Labs Inc.** Founder & CEO
 - **Sam's Club (Walmart)** TPM, AI/ML (Oct 2023 to May 2026); earlier Principal Cloud PM. **Walmart** Sr PM, Technology
+- **Bestie Labs Inc.** Founder
 - **BP**, **Accenture** (Sr Software Engineer / Data Scientist)
 - **Gauntlet AI** AI Engineering Fellow (Jun to Aug 2026)
 
