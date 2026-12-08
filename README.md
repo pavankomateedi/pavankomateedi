@@ -60,7 +60,7 @@ Built during the **Gauntlet AI AI Engineering Fellowship** (Austin, Jun to Aug 2
 
 ## Background
 
-- **Sam's Club (Walmart)**, Technical Program Manager, AI/ML (Oct 2023 to May 2026)
+- **Sam's Club (Walmart)**, Principal Technical Program Manager, AI/ML (Oct 2023 to May 2026)
 - **Bestie Labs Inc.**, Founder
 - **Gauntlet AI**, AI Engineering Fellow (Jun to Aug 2026)
 
