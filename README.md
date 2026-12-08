@@ -60,10 +60,18 @@ Built during the **Gauntlet AI AI Engineering Fellowship** (Austin, Jun to Aug 2
 
 ## Background
 
-- **Sam's Club (Walmart)** TPM, AI/ML (Oct 2023 to May 2026); earlier Principal Cloud PM. **Walmart** Sr PM, Technology
-- **Bestie Labs Inc.** Founder
-- **BP**, **Accenture** (Sr Software Engineer / Data Scientist)
-- **Gauntlet AI** AI Engineering Fellow (Jun to Aug 2026)
+- **Sam's Club (Walmart)**, Technical Program Manager, AI/ML (Oct 2023 to May 2026)
+- **Bestie Labs Inc.**, Founder
+- **Gauntlet AI**, AI Engineering Fellow (Jun to Aug 2026)
+
+**Previous organizations**
+
+| Organization | Role | Years |
+|---|---|---|
+| **Sam's Club (Walmart)** | Principal Cloud Program Manager | 2018 to 2022 |
+| **Walmart** | Senior Product Manager, Technology | 2016 to 2018 |
+| **BP** | Senior Project Manager | 2011 to 2015 |
+| **Accenture** | Senior Software Engineer / Data Scientist | 2003 to 2010 |
 
 ---
 
